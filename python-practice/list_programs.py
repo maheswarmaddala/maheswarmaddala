@@ -1,4 +1,4 @@
-"""Beginner-friendly list practice programs."""
+"""Beginner-friendly Python list practice programs."""
 
 def linear_search(numbers, target):
     for index, number in enumerate(numbers):
@@ -7,11 +7,7 @@ def linear_search(numbers, target):
     return -1
 
 def count_greater_than(numbers, value):
-    count = 0
-    for number in numbers:
-        if number > value:
-            count += 1
-    return count
+    return sum(1 for number in numbers if number > value)
 
 def calculate_average(numbers):
     if not numbers:
