@@ -7,7 +7,7 @@ A Python command-line program that reads student marks from CSV and displays gra
 python marks_analyzer.py
 ```
 
-The included `students.csv` is sample data. Uses Python's built-in `csv` module only.
+The included students.csv contains sample data. Uses Python's built-in csv module only.
 
 ## Demonstrates
 - Reading CSV files
