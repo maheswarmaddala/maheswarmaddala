@@ -1,14 +1,6 @@
 # Python Practice Programs
 
-Beginner-friendly programs covering common list and number problems.
-
-## Topics
-- Linear search
-- Count values greater than a target
-- Calculate a list average
-- Find every index of a value
-- Find missing numbers in a range
-- Find the second-largest distinct number
+Beginner Python exercises covering linear search, list average, counting values, finding all indexes, missing numbers, and second-largest value.
 
 ## Run
 ```bash
