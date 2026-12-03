@@ -1,0 +1,7 @@
+stop_id,stop_name,latitude,longitude,route_id
+S001,Central Station,17.3850,78.4867,R1
+S002,City Hospital,17.3900,78.4900,R2
+S002,Duplicate ID Example,17.4000,78.5000,R3
+S004,,17.4100,78.5100,R4
+S005,Out of Range Latitude,95.0000,78.5200,R5
+S006,Out of Range Longitude,17.4200,190.0000,R6
